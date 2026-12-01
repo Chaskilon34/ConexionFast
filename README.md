@@ -60,10 +60,10 @@ El proyecto contempla el desarrollo de una página web funcional para talleres, 
 | `00-VISUAL` | Material visual del proyecto |
 | `01-ANALISIS` | Levantamiento de información, BPMN, requerimientos, mockups, costos y Gantt |
 | `02-DISENO` | Casos de uso, diagrama de clases, diagrama de despliegue y prototipo navegable |
-| `03-DESARROLLO` | Código fuente (trimestres 3 y 4) |
-| `04-PRUEBAS` | Pruebas de software (trimestre 5) |
-| `05-IMPLEMENTACION` | Planes de instalación, respaldo, migración y capacitación (trimestre 5) |
-| `06-MANUALES` | Manuales de instalación, técnico y de usuario (trimestre 5) |
+| `03-DESARROLLO` | Código fuente  |
+| `04-PRUEBAS` | Pruebas de software  |
+| `05-IMPLEMENTACION` | Planes de instalación, respaldo, migración y capacitación  |
+| `06-MANUALES` | Manuales de instalación, técnico y de usuario  |
 
 ## Estado del proyecto
 
