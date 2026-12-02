@@ -97,8 +97,5 @@
 - Un punto a vigilar es el inicio de sesión entre mecánicos y clientes: solo el **56,2 %** lo considera cómodo, así que conviene un acceso simple.
 - Cada porcentaje alimenta un requisito de la lista trazable (RF-01, RF-02, RF-03, RF-06, RF-08, RNF-03, RNF-04 y RNF-05).
 
----
 
-## 4. Nota para revisar antes de entregar
 
-En la lista trazable del documento de requisitos hay dos porcentajes que no coinciden con las encuestas: el RF-2 dice que el 87,5 % de proveedores y el 56,3 % de mecánicos respondieron que sí, y la encuesta da **56,2 %** (9 de 16). También conviene verificar que los números de RF en los textos de las preguntas (RF-04, RF-07, RF-09) correspondan a la numeración final de sus requisitos, porque no coinciden con la del documento.
