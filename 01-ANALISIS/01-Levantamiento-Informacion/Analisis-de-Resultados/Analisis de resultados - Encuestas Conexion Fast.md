@@ -95,7 +95,7 @@
 - Hay aceptación alta de la solución: el **94,1 %** de los usuarios usaría una aplicación para buscar repuestos y el **100 %** de los proveedores quiere más visibilidad.
 - La mayoría de los proveedores (**82,4 %**) ya lleva su inventario en Excel o cuaderno, lo que respalda la importación por Excel/CSV (RF-04).
 - Un punto a vigilar es el inicio de sesión entre mecánicos y clientes: solo el **56,2 %** lo considera cómodo, así que conviene un acceso simple.
-- Cada porcentaje alimenta un requisito de la lista trazable (RF-01, RF-02, RF-03, RF-06, RF-08, RNF-03, RNF-04 y RNF-05).
+
 
 
 
