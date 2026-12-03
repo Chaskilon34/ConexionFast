@@ -4,4 +4,4 @@ Diagrama de Gantt del proyecto **Conexión Fast**, con los sprints, las tareas y
 
 | Diagrama | URL |
 |-----|------|
-| Diagrama Gantt: | Click |
+| Diagrama Gantt: | [Click](https://chaskilon34.github.io/conexion-fast-Diagrmas/D_Gantt/) |
